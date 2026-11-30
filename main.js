@@ -1,1233 +1,776 @@
-/* =========================
-   CONFIGURATION
-========================= */
+/* =====================================
+   01. API CONFIGURATION
+===================================== */
 
 const API_BASE_URL =
-"https://none-store-api.morteza-morteza-afg88.workers.dev";
+    "https://none-store-api.morteza-morteza-afg88.workers.dev";
 
 
-/* =========================
-   TRANSLATIONS
-========================= */
+/* =====================================
+   02. TRANSLATIONS
+===================================== */
 
 const translations = {
 
     fa: {
-        nav_home:"خانه",
-        nav_apps:"اپلیکیشن‌ها",
-        nav_categories:"دسته‌بندی‌ها",
-        nav_about:"درباره ما",
+        nav_home: "خانه",
+        nav_apps: "اپلیکیشن‌ها",
+        nav_categories: "دسته‌بندی‌ها",
+        nav_about: "درباره ما",
 
-        hero_badge:"دنیای دیجیتال، یک قدم نزدیک‌تر",
-        hero_title:"اپلیکیشن‌های مورد علاقه‌ات",
-        hero_highlight:"اینجا هستند.",
-        hero_description:"مجموعه‌ای از اپلیکیشن‌ها، ابزارها و تجربه‌های دیجیتال؛ همه در یک مکان.",
-        search_placeholder:"جستجوی اپلیکیشن...",
-        hero_meta:"ساده، سریع و همیشه در دسترس",
+        hero_badge: "دنیای دیجیتال، یک قدم نزدیک‌تر",
+        hero_title: "اپلیکیشن‌های مورد علاقه‌ات",
+        hero_highlight: "اینجا هستند.",
+        hero_description: "مجموعه‌ای از اپلیکیشن‌ها، ابزارها و تجربه‌های دیجیتال؛ همه در یک مکان.",
+        search_placeholder: "جستجوی اپلیکیشن...",
+        hero_meta: "ساده، سریع و همیشه در دسترس",
 
-        stat_apps:"اپلیکیشن",
-        stat_languages:"زبان",
-        stat_possibilities:"امکانات",
+        stat_apps: "اپلیکیشن",
+        stat_languages: "زبان",
+        stat_possibilities: "امکانات",
 
-        categories_title:"دسته‌بندی‌ها",
-        cat_all:"همه",
-        cat_tools:"ابزارها",
-        cat_games:"بازی‌ها",
-        cat_social:"اجتماعی",
-        cat_productivity:"بهره‌وری",
+        category_eyebrow: "EXPLORE",
+        categories_title: "دسته‌بندی‌ها",
 
-        apps_title:"اپلیکیشن‌ها",
+        cat_all: "همه",
+        cat_tools: "ابزارها",
+        cat_games: "بازی‌ها",
+        cat_social: "اجتماعی",
+        cat_productivity: "بهره‌وری",
 
-        empty_title:"چیزی پیدا نشد!",
-        empty_description:"عبارت دیگری را جستجو کنید.",
+        apps_eyebrow: "COLLECTION",
+        apps_title: "اپلیکیشن‌ها",
 
-        about_title:"فراتر از یک فروشگاه اپلیکیشن.",
-        about_description:"None Store فضایی برای معرفی و انتشار اپلیکیشن‌ها و ابزارهای دیجیتال است.",
+        empty_title: "چیزی پیدا نشد!",
+        empty_description: "عبارت دیگری را جستجو کنید.",
 
-        footer_description:"دنیای اپلیکیشن‌ها در یک مکان.",
-        footer_rights:"تمامی حقوق محفوظ است.",
+        about_eyebrow: "ABOUT NONE",
+        about_title: "فراتر از یک فروشگاه اپلیکیشن.",
+        about_description: "None Store فضایی برای معرفی و انتشار اپلیکیشن‌ها و ابزارهای دیجیتال است.",
 
-        connecting:"در حال اتصال...",
-        online:"اتصال برقرار است",
-        offline:"اتصال به سرور برقرار نشد",
+        footer_description: "دنیای اپلیکیشن‌ها در یک مکان.",
+        footer_rights: "تمامی حقوق محفوظ است.",
 
-        loading:"در حال دریافت اپلیکیشن‌ها...",
-        load_error:"دریافت اطلاعات ناموفق بود.",
-        retry:"تلاش دوباره",
-
-        sort_newest:"جدیدترین",
-        sort_name:"نام",
-        sort_featured:"ویژه‌ها",
-
-        refresh:"به‌روزرسانی",
-        details:"جزئیات",
-        download:"دانلود",
-
-        featured:"ویژه",
-        no_description:"برای این اپلیکیشن توضیحی ثبت نشده است.",
-
-        category:"دسته‌بندی",
-        version:"نسخه",
-        size:"حجم",
-        android:"اندروید",
-
-        versions:"نسخه‌های منتشرشده",
-        latest:"آخرین نسخه",
-        no_versions:"هنوز نسخه‌ای برای این اپلیکیشن ثبت نشده است.",
-
-        not_found:"اطلاعات این اپلیکیشن پیدا نشد.",
-        download_unavailable:"لینک دانلود هنوز ثبت نشده است.",
-        apps_count:"اپلیکیشن"
+        download: "دانلود",
+        loading: "در حال دریافت اطلاعات...",
+        error: "خطا در دریافت اطلاعات",
+        no_apps: "هنوز اپلیکیشنی منتشر نشده است.",
+        app_count: "اپلیکیشن"
     },
 
     en: {
-        nav_home:"Home",
-        nav_apps:"Applications",
-        nav_categories:"Categories",
-        nav_about:"About",
+        nav_home: "Home",
+        nav_apps: "Applications",
+        nav_categories: "Categories",
+        nav_about: "About",
 
-        hero_badge:"The digital world, one step closer",
-        hero_title:"Your favorite applications",
-        hero_highlight:"are right here.",
-        hero_description:"A collection of applications, tools and digital experiences — all in one place.",
-        search_placeholder:"Search applications...",
-        hero_meta:"Simple, fast and always accessible",
+        hero_badge: "The digital world, one step closer",
+        hero_title: "Your favorite applications",
+        hero_highlight: "are here.",
+        hero_description: "A collection of applications, tools and digital experiences, all in one place.",
+        search_placeholder: "Search applications...",
+        hero_meta: "Simple, fast and always accessible",
 
-        stat_apps:"Applications",
-        stat_languages:"Languages",
-        stat_possibilities:"Possibilities",
+        stat_apps: "Applications",
+        stat_languages: "Languages",
+        stat_possibilities: "Possibilities",
 
-        categories_title:"Categories",
-        cat_all:"All",
-        cat_tools:"Tools",
-        cat_games:"Games",
-        cat_social:"Social",
-        cat_productivity:"Productivity",
+        category_eyebrow: "EXPLORE",
+        categories_title: "Categories",
 
-        apps_title:"Applications",
+        cat_all: "All",
+        cat_tools: "Tools",
+        cat_games: "Games",
+        cat_social: "Social",
+        cat_productivity: "Productivity",
 
-        empty_title:"Nothing found!",
-        empty_description:"Try another search term.",
+        apps_eyebrow: "COLLECTION",
+        apps_title: "Applications",
 
-        about_title:"More than an app store.",
-        about_description:"None Store is a place to discover and publish applications and digital tools.",
+        empty_title: "Nothing found!",
+        empty_description: "Try searching for something else.",
 
-        footer_description:"The world of apps in one place.",
-        footer_rights:"All rights reserved.",
+        about_eyebrow: "ABOUT NONE",
+        about_title: "More than an app store.",
+        about_description: "None Store is a platform for discovering and publishing applications and digital tools.",
 
-        connecting:"Connecting...",
-        online:"Connected",
-        offline:"Server connection failed",
+        footer_description: "The world of applications in one place.",
+        footer_rights: "All rights reserved.",
 
-        loading:"Loading applications...",
-        load_error:"Could not load data.",
-        retry:"Try again",
-
-        sort_newest:"Newest",
-        sort_name:"Name",
-        sort_featured:"Featured",
-
-        refresh:"Refresh",
-        details:"Details",
-        download:"Download",
-
-        featured:"Featured",
-        no_description:"No description available.",
-
-        category:"Category",
-        version:"Version",
-        size:"Size",
-        android:"Android",
-
-        versions:"Available versions",
-        latest:"Latest",
-        no_versions:"No versions published yet.",
-
-        not_found:"Application not found.",
-        download_unavailable:"Download link is not available yet.",
-        apps_count:"Apps"
+        download: "Download",
+        loading: "Loading...",
+        error: "Failed to load data",
+        no_apps: "No applications published yet.",
+        app_count: "Apps"
     },
 
     ar: {
-        nav_home:"الرئيسية",
-        nav_apps:"التطبيقات",
-        nav_categories:"الفئات",
-        nav_about:"من نحن",
+        nav_home: "الرئيسية",
+        nav_apps: "التطبيقات",
+        nav_categories: "التصنيفات",
+        nav_about: "معلومات عنا",
 
-        hero_badge:"العالم الرقمي أقرب بخطوة",
-        hero_title:"تطبيقاتك المفضلة",
-        hero_highlight:"هنا.",
-        hero_description:"مجموعة من التطبيقات والأدوات والتجارب الرقمية في مكان واحد.",
-        search_placeholder:"ابحث عن التطبيقات...",
-        hero_meta:"بسيط وسريع ومتاح دائمًا",
+        hero_badge: "العالم الرقمي أقرب إليك",
+        hero_title: "تطبيقاتك المفضلة",
+        hero_highlight: "هنا.",
+        hero_description: "مجموعة من التطبيقات والأدوات والتجارب الرقمية في مكان واحد.",
+        search_placeholder: "ابحث عن التطبيقات...",
+        hero_meta: "بسيط وسريع ومتاح دائماً",
 
-        stat_apps:"تطبيقات",
-        stat_languages:"لغات",
-        stat_possibilities:"إمكانيات",
+        stat_apps: "التطبيقات",
+        stat_languages: "اللغات",
+        stat_possibilities: "الإمكانيات",
 
-        categories_title:"الفئات",
-        cat_all:"الكل",
-        cat_tools:"أدوات",
-        cat_games:"ألعاب",
-        cat_social:"اجتماعي",
-        cat_productivity:"إنتاجية",
+        category_eyebrow: "استكشف",
+        categories_title: "التصنيفات",
 
-        apps_title:"التطبيقات",
+        cat_all: "الكل",
+        cat_tools: "الأدوات",
+        cat_games: "الألعاب",
+        cat_social: "اجتماعي",
+        cat_productivity: "الإنتاجية",
 
-        empty_title:"لم يتم العثور على شيء!",
-        empty_description:"جرّب كلمة بحث أخرى.",
+        apps_eyebrow: "المجموعة",
+        apps_title: "التطبيقات",
 
-        about_title:"أكثر من متجر تطبيقات.",
-        about_description:"None Store مساحة لاكتشاف ونشر التطبيقات والأدوات الرقمية.",
+        empty_title: "لم يتم العثور على شيء!",
+        empty_description: "حاول البحث عن شيء آخر.",
 
-        footer_description:"عالم التطبيقات في مكان واحد.",
-        footer_rights:"جميع الحقوق محفوظة.",
+        about_eyebrow: "عن NONE",
+        about_title: "أكثر من متجر تطبيقات.",
+        about_description: "None Store منصة لاكتشاف ونشر التطبيقات والأدوات الرقمية.",
 
-        connecting:"جارٍ الاتصال...",
-        online:"متصل",
-        offline:"تعذر الاتصال بالخادم",
+        footer_description: "عالم التطبيقات في مكان واحد.",
+        footer_rights: "جميع الحقوق محفوظة.",
 
-        loading:"جارٍ تحميل التطبيقات...",
-        load_error:"تعذر تحميل البيانات.",
-        retry:"حاول مجددًا",
-
-        sort_newest:"الأحدث",
-        sort_name:"الاسم",
-        sort_featured:"المميزة",
-
-        refresh:"تحديث",
-        details:"التفاصيل",
-        download:"تنزيل",
-
-        featured:"مميز",
-        no_description:"لا يوجد وصف لهذا التطبيق.",
-
-        category:"الفئة",
-        version:"الإصدار",
-        size:"الحجم",
-        android:"أندرويد",
-
-        versions:"الإصدارات المتاحة",
-        latest:"الأحدث",
-        no_versions:"لا توجد إصدارات منشورة بعد.",
-
-        not_found:"لم يتم العثور على التطبيق.",
-        download_unavailable:"رابط التنزيل غير متاح بعد.",
-        apps_count:"تطبيق"
+        download: "تحميل",
+        loading: "جار التحميل...",
+        error: "فشل تحميل البيانات",
+        no_apps: "لا توجد تطبيقات منشورة حالياً.",
+        app_count: "تطبيق"
     },
 
     de: {
-        nav_home:"Startseite",
-        nav_apps:"Apps",
-        nav_categories:"Kategorien",
-        nav_about:"Über uns",
+        nav_home: "Startseite",
+        nav_apps: "Apps",
+        nav_categories: "Kategorien",
+        nav_about: "Über uns",
 
-        hero_badge:"Die digitale Welt, einen Schritt näher",
-        hero_title:"Deine Lieblings-Apps",
-        hero_highlight:"sind hier.",
-        hero_description:"Eine Sammlung von Apps, Tools und digitalen Erlebnissen an einem Ort.",
-        search_placeholder:"Apps suchen...",
-        hero_meta:"Einfach, schnell und immer verfügbar",
+        hero_badge: "Die digitale Welt, einen Schritt näher",
+        hero_title: "Deine Lieblings-Apps",
+        hero_highlight: "sind hier.",
+        hero_description: "Eine Sammlung von Apps, Tools und digitalen Erlebnissen an einem Ort.",
+        search_placeholder: "Apps suchen...",
+        hero_meta: "Einfach, schnell und immer verfügbar",
 
-        stat_apps:"Apps",
-        stat_languages:"Sprachen",
-        stat_possibilities:"Möglichkeiten",
+        stat_apps: "Apps",
+        stat_languages: "Sprachen",
+        stat_possibilities: "Möglichkeiten",
 
-        categories_title:"Kategorien",
-        cat_all:"Alle",
-        cat_tools:"Werkzeuge",
-        cat_games:"Spiele",
-        cat_social:"Soziales",
-        cat_productivity:"Produktivität",
+        category_eyebrow: "ENTDECKEN",
+        categories_title: "Kategorien",
 
-        apps_title:"Apps",
+        cat_all: "Alle",
+        cat_tools: "Werkzeuge",
+        cat_games: "Spiele",
+        cat_social: "Soziales",
+        cat_productivity: "Produktivität",
 
-        empty_title:"Nichts gefunden!",
-        empty_description:"Versuche einen anderen Suchbegriff.",
+        apps_eyebrow: "SAMMLUNG",
+        apps_title: "Apps",
 
-        about_title:"Mehr als ein App-Store.",
-        about_description:"None Store ist ein Ort zum Entdecken und Veröffentlichen digitaler Apps und Tools.",
+        empty_title: "Nichts gefunden!",
+        empty_description: "Versuche einen anderen Suchbegriff.",
 
-        footer_description:"Die Welt der Apps an einem Ort.",
-        footer_rights:"Alle Rechte vorbehalten.",
+        about_eyebrow: "ÜBER NONE",
+        about_title: "Mehr als ein App-Store.",
+        about_description: "None Store ist eine Plattform zum Entdecken und Veröffentlichen digitaler Apps und Tools.",
 
-        connecting:"Verbindung wird hergestellt...",
-        online:"Verbunden",
-        offline:"Server nicht erreichbar",
+        footer_description: "Die Welt der Apps an einem Ort.",
+        footer_rights: "Alle Rechte vorbehalten.",
 
-        loading:"Apps werden geladen...",
-        load_error:"Daten konnten nicht geladen werden.",
-        retry:"Erneut versuchen",
-
-        sort_newest:"Neueste",
-        sort_name:"Name",
-        sort_featured:"Empfohlen",
-
-        refresh:"Aktualisieren",
-        details:"Details",
-        download:"Herunterladen",
-
-        featured:"Empfohlen",
-        no_description:"Keine Beschreibung verfügbar.",
-
-        category:"Kategorie",
-        version:"Version",
-        size:"Größe",
-        android:"Android",
-
-        versions:"Verfügbare Versionen",
-        latest:"Neueste",
-        no_versions:"Noch keine Version veröffentlicht.",
-
-        not_found:"App nicht gefunden.",
-        download_unavailable:"Download-Link noch nicht verfügbar.",
-        apps_count:"Apps"
+        download: "Herunterladen",
+        loading: "Wird geladen...",
+        error: "Fehler beim Laden",
+        no_apps: "Noch keine Apps veröffentlicht.",
+        app_count: "Apps"
     }
 
 };
 
 
-/* =========================
-   STATE
-========================= */
+/* =====================================
+   03. APPLICATION STATE
+===================================== */
 
-const state = {
+let currentLanguage =
+    localStorage.getItem("none_language") || "fa";
 
-    lang:localStorage.getItem("ns_lang") || "fa",
+let currentTheme =
+    localStorage.getItem("none_theme") || "light";
 
-    theme:localStorage.getItem("ns_theme") || "light",
+let currentCategory = "all";
 
-    apps:[],
+let applications = [];
 
-    categories:[],
-
-    category:"all",
-
-    query:"",
-
-    sort:"newest"
-
-};
+let isLoading = false;
 
 
-/* =========================
-   HELPERS
-========================= */
+/* =====================================
+   04. ELEMENTS
+===================================== */
 
-const $ = id => document.getElementById(id);
+const appGrid = document.getElementById("appGrid");
 
-const t = key =>
-    translations[state.lang]?.[key] ||
-    translations.en[key] ||
-    key;
+const appCount = document.getElementById("appCount");
+
+const resultCount = document.getElementById("resultCount");
+
+const emptyState = document.getElementById("emptyState");
+
+const searchInput = document.getElementById("searchInput");
+
+const themeBtn = document.getElementById("themeBtn");
+
+const languageBtn = document.getElementById("languageBtn");
+
+const languageMenu = document.getElementById("languageMenu");
+
+const currentLanguageElement =
+    document.getElementById("currentLanguage");
+
+const menuBtn = document.getElementById("menuBtn");
+
+const mobileMenu = document.getElementById("mobileMenu");
 
 
-function escapeHTML(value) {
+/* =====================================
+   05. TRANSLATION FUNCTION
+===================================== */
 
-    return String(value ?? "").replace(/[&<>"']/g, c => ({
-        "&":"&amp;",
-        "<":"&lt;",
-        ">":"&gt;",
-        '"':"&quot;",
-        "'":"&#39;"
-    })[c]);
+function translate(key) {
 
-}
-
-
-function safeUrl(value) {
-
-    try {
-
-        const url = new URL(value,location.href);
-
-        return ["https:","http:"].includes(url.protocol)
-            ? url.href
-            : "";
-
-    } catch {
-
-        return "";
-
-    }
+    return translations[currentLanguage]?.[key]
+        || translations.en[key]
+        || key;
 
 }
 
 
-/* =========================
-   LANGUAGE
-========================= */
+function updateTranslations() {
 
-function applyLanguage(lang) {
+    document.querySelectorAll("[data-i18n]").forEach(element => {
 
-    if(!translations[lang]) return;
+        const key = element.dataset.i18n;
 
-    state.lang = lang;
+        element.textContent = translate(key);
 
-    localStorage.setItem("ns_lang",lang);
+    });
 
-    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+
+        const key = element.dataset.i18nPlaceholder;
+
+        element.placeholder = translate(key);
+
+    });
+
+    document.documentElement.lang = currentLanguage;
 
     document.documentElement.dir =
-        ["fa","ar"].includes(lang) ? "rtl" : "ltr";
+        currentLanguage === "en" || currentLanguage === "de"
+            ? "ltr"
+            : "rtl";
 
-    document.querySelectorAll("[data-i18n]").forEach(el => {
+    currentLanguageElement.textContent =
+        currentLanguage.toUpperCase();
 
-        const key = el.dataset.i18n;
-
-        if(translations[lang][key]) {
-            el.textContent = translations[lang][key];
-        }
-
-    });
-
-    document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
-
-        const key = el.dataset.i18nPlaceholder;
-
-        if(translations[lang][key]) {
-            el.placeholder = translations[lang][key];
-        }
-
-    });
-
-    $("currentLanguage").textContent = lang.toUpperCase();
-
-    $("languageMenu").classList.remove("show");
-
-    renderCategories();
+    document.title = "None Store | App Store";
 
     renderApps();
 
 }
 
 
-/* =========================
-   THEME
-========================= */
+/* =====================================
+   06. LANGUAGE MENU
+===================================== */
 
-function applyTheme(theme) {
+languageBtn.addEventListener("click", () => {
 
-    state.theme = theme;
+    languageMenu.classList.toggle("show");
 
-    document.documentElement.dataset.theme = theme;
-
-    localStorage.setItem("ns_theme",theme);
-
-    document.querySelector('meta[name="theme-color"]').content =
-        theme === "dark" ? "#0c0e13" : "#f5f6f8";
-
-}
+});
 
 
-/* =========================
-   API STATUS
-========================= */
+document.querySelectorAll("[data-lang]").forEach(button => {
 
-function setApiStatus(status) {
+    button.addEventListener("click", () => {
 
-    const el = $("apiStatus");
+        const language = button.dataset.lang;
 
-    el.className = "api-status " + status;
+        if (!translations[language]) return;
 
-    el.querySelector("span").textContent =
-        t(status === "online" ? "online" :
-          status === "offline" ? "offline" : "connecting");
+        currentLanguage = language;
 
-}
+        localStorage.setItem("none_language", language);
+
+        languageMenu.classList.remove("show");
+
+        updateTranslations();
+
+    });
+
+});
 
 
-/* =========================
-   API REQUEST
-========================= */
+document.addEventListener("click", event => {
 
-async function api(path) {
+    if (!event.target.closest(".language-box")) {
 
-    const response = await fetch(
-        API_BASE_URL + path,
-        {
-            method:"GET",
-            headers:{
-                Accept:"application/json"
-            },
-            cache:"no-store"
-        }
-    );
+        languageMenu.classList.remove("show");
 
-    const payload = await response.json();
+    }
 
-    if(!response.ok || payload.success === false) {
+});
 
-        throw new Error(
-            payload.message || "API request failed"
+
+/* =====================================
+   07. THEME
+===================================== */
+
+function applyTheme() {
+
+    if (currentTheme === "dark") {
+
+        document.documentElement.setAttribute(
+            "data-theme",
+            "dark"
+        );
+
+    } else {
+
+        document.documentElement.removeAttribute(
+            "data-theme"
         );
 
     }
 
-    return payload;
-
 }
 
 
-/* =========================
-   CATEGORY HELPERS
-========================= */
+themeBtn.addEventListener("click", () => {
 
-function categorySlugFor(app) {
+    currentTheme =
+        currentTheme === "light" ? "dark" : "light";
 
-    const category = state.categories.find(
-        c => String(c.id) === String(app.category_id)
-    );
+    localStorage.setItem("none_theme", currentTheme);
 
-    return category?.slug || app.category_slug || "";
+    applyTheme();
 
-}
+});
 
 
-function categoryNameFor(app) {
+/* =====================================
+   08. MOBILE MENU
+===================================== */
 
-    const category = state.categories.find(
-        c => String(c.id) === String(app.category_id)
-    );
+menuBtn.addEventListener("click", () => {
 
-    return app.category_name || category?.name || "";
+    menuBtn.classList.toggle("active");
 
-}
+    mobileMenu.classList.toggle("show");
 
+});
 
-/* =========================
-   CATEGORY RENDER
-========================= */
 
-function renderCategories() {
+mobileMenu.querySelectorAll("a").forEach(link => {
 
-    const grid = $("categoryGrid");
+    link.addEventListener("click", () => {
 
-    const fixed = [
+        menuBtn.classList.remove("active");
 
-        {slug:"all",name:t("cat_all"),icon:"✦"},
+        mobileMenu.classList.remove("show");
 
-        {slug:"tools",name:t("cat_tools"),icon:"⌘"},
+    });
 
-        {slug:"games",name:t("cat_games"),icon:"◈"},
+});
 
-        {slug:"social",name:t("cat_social"),icon:"◎"},
 
-        {slug:"productivity",name:t("cat_productivity"),icon:"▤"}
+/* =====================================
+   09. API REQUEST
+===================================== */
 
-    ];
-
-    const known = new Set(fixed.map(c => c.slug));
-
-    const extra = state.categories
-
-        .filter(c => c.slug && !known.has(c.slug))
-
-        .map(c => ({
-            slug:c.slug,
-            name:c.name,
-            icon:c.icon || "◇"
-        }));
-
-    grid.innerHTML = [...fixed,...extra].map(c => `
-
-        <button
-            class="category-card ${state.category === c.slug ? "active" : ""}"
-            data-category="${escapeHTML(c.slug)}"
-        >
-
-            <span class="category-icon">
-                ${escapeHTML(c.icon)}
-            </span>
-
-            <span>${escapeHTML(c.name)}</span>
-
-        </button>
-
-    `).join("");
-
-}
-
-
-/* =========================
-   FILTER
-========================= */
-
-function filteredApps() {
-
-    let list = [...state.apps];
-
-    if(state.category !== "all") {
-
-        list = list.filter(app =>
-
-            categorySlugFor(app) === state.category ||
-
-            String(app.category_id) === state.category
-
-        );
-
-    }
-
-    if(state.query) {
-
-        const query = state.query.toLowerCase();
-
-        list = list.filter(app => {
-
-            const values = [
-
-                app.title,
-                app.name,
-                app.description,
-                app.short_description,
-                categoryNameFor(app),
-                app.slug
-
-            ];
-
-            return values.some(value =>
-                String(value || "").toLowerCase().includes(query)
-            );
-
-        });
-
-    }
-
-    if(state.sort === "name") {
-
-        list.sort((a,b) =>
-            String(a.title || a.name || "")
-            .localeCompare(String(b.title || b.name || ""),state.lang)
-        );
-
-    }
-
-    else if(state.sort === "featured") {
-
-        list.sort((a,b) =>
-            Number(b.featured) - Number(a.featured)
-        );
-
-    }
-
-    else {
-
-        list.sort((a,b) =>
-            new Date(b.created_at || 0) -
-            new Date(a.created_at || 0)
-        );
-
-    }
-
-    return list;
-
-}
-
-
-/* =========================
-   APP ICON
-========================= */
-
-function appIcon(app) {
-
-    const url = safeUrl(app.icon_url || app.icon);
-
-    if(url) {
-
-        return `
-            <img
-                src="${escapeHTML(url)}"
-                alt=""
-                loading="lazy"
-                onerror="this.remove()"
-            >
-        `;
-
-    }
-
-    return escapeHTML(
-        (app.title || app.name || "N").trim().charAt(0).toUpperCase()
-    );
-
-}
-
-
-/* =========================
-   APP RENDER
-========================= */
-
-function renderApps() {
-
-    const grid = $("appGrid");
-
-    if(!grid) return;
-
-    const list = filteredApps();
-
-    $("appCount").textContent =
-        String(state.apps.length).padStart(2,"0");
-
-    $("resultCount").textContent =
-        `${list.length} ${t("apps_count")}`;
-
-    grid.innerHTML = list.map((app,index) => {
-
-        const title = app.title || app.name || "Untitled";
-
-        const description =
-            app.short_description ||
-            app.description ||
-            t("no_description");
-
-        const category = categoryNameFor(app);
-
-        const featured = Number(app.featured) === 1;
-
-        return `
-
-            <article
-                class="app-card"
-                style="animation-delay:${Math.min(index*45,300)}ms"
-            >
-
-                <div class="app-top">
-
-                    <div class="app-icon">
-                        ${appIcon(app)}
-                    </div>
-
-                    <div class="app-info">
-
-                        <h3>${escapeHTML(title)}</h3>
-
-                        <span>${escapeHTML(category || "None Store")}</span>
-
-                        ${featured ? `
-                            <span class="featured-tag">
-                                ${t("featured")}
-                            </span>
-                        ` : ""}
-
-                    </div>
-
-                </div>
-
-                <p class="app-description">
-                    ${escapeHTML(description)}
-                </p>
-
-                <div class="app-footer">
-
-                    <div class="app-meta">
-                        ${escapeHTML(app.slug || "")}
-                    </div>
-
-                    <div class="app-actions">
-
-                        <button
-                            class="details-btn"
-                            data-details="${escapeHTML(app.slug)}"
-                        >
-                            ${t("details")}
-                        </button>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-        `;
-
-    }).join("");
-
-    $("emptyState").classList.toggle(
-        "show",
-        list.length === 0
-    );
-
-}
-
-
-/* =========================
-   LOAD DATA
-========================= */
-
-async function loadData() {
-
-    $("loadingState").hidden = false;
-
-    $("errorState").hidden = true;
-
-    $("emptyState").classList.remove("show");
-
-    $("appGrid").innerHTML = "";
+async function apiRequest(endpoint) {
 
     try {
 
-        const [appsResult,catsResult] = await Promise.all([
+        const response = await fetch(
+            API_BASE_URL + endpoint,
+            {
+                method: "GET",
+                headers: {
+                    "Accept": "application/json"
+                }
+            }
+        );
 
-            api("/api/apps"),
+        if (!response.ok) {
 
-            api("/api/categories")
+            throw new Error(
+                "API Request Failed: " + response.status
+            );
 
-        ]);
+        }
 
-        state.apps = Array.isArray(appsResult.data)
-            ? appsResult.data : [];
+        const result = await response.json();
 
-        state.categories = Array.isArray(catsResult.data)
-            ? catsResult.data : [];
+        if (!result.success) {
 
-        setApiStatus("online");
+            throw new Error(
+                result.message || "API Error"
+            );
 
-        renderCategories();
+        }
 
-        renderApps();
+        return result.data ?? result;
 
-    }
+    } catch (error) {
 
-    catch(error) {
+        console.error("API Error:", error);
 
-        console.error("None Store API:",error);
-
-        state.apps = [];
-
-        state.categories = [];
-
-        setApiStatus("offline");
-
-        $("errorState").hidden = false;
-
-        renderCategories();
-
-        renderApps();
-
-    }
-
-    finally {
-
-        $("loadingState").hidden = true;
+        throw error;
 
     }
 
 }
 
 
-/* =========================
-   FORMAT SIZE
-========================= */
+/* =====================================
+   10. NORMALIZE APPLICATION DATA
+===================================== */
 
-function formatSize(bytes) {
+function normalizeApplication(app) {
 
-    const number = Number(bytes);
+    return {
 
-    if(!Number.isFinite(number) || number <= 0) {
-        return "—";
-    }
+        id: app.id,
 
-    const units = ["B","KB","MB","GB"];
+        name: app.name || app.title || "Unknown",
 
-    const index = Math.min(
-        Math.floor(Math.log(number)/Math.log(1024)),
-        3
-    );
+        slug: app.slug || "",
 
-    return (
-        number / Math.pow(1024,index)
-    ).toFixed(index === 0 ? 0 : 1) + " " + units[index];
+        description:
+            app.description || "",
+
+        category:
+            String(
+                app.category_slug ||
+                app.category ||
+                app.category_name ||
+                ""
+            ).toLowerCase(),
+
+        version:
+            app.version || app.latest_version || "1.0",
+
+        size:
+            app.size || "",
+
+        icon:
+            app.icon_url ||
+            app.icon ||
+            app.image ||
+            "",
+
+        download:
+            app.download_url ||
+            app.download_link ||
+            app.download ||
+            "#",
+
+        color:
+            app.color || "#635bff"
+
+    };
 
 }
 
 
-/* =========================
-   APP DETAILS
-========================= */
+/* =====================================
+   11. LOAD APPLICATIONS
+===================================== */
 
-async function showDetails(slug) {
+async function loadApplications() {
 
-    if(!slug) return;
+    if (isLoading) return;
 
-    $("modalContent").innerHTML = `
-        <div class="loading-state">
-            <span class="loader"></span>
+    isLoading = true;
+
+    appGrid.innerHTML = "";
+
+    emptyState.classList.remove("show");
+
+    appGrid.innerHTML = `
+        <div style="
+            grid-column:1/-1;
+            text-align:center;
+            padding:40px;
+            color:var(--muted);
+        ">
+            ${translate("loading")}
         </div>
     `;
 
-    $("appModal").classList.add("show");
-
-    document.body.style.overflow = "hidden";
-
     try {
 
-        const result = await api(
-            "/api/apps/" + encodeURIComponent(slug)
-        );
+        const result = await apiRequest("/api/apps");
 
-        const app = result.data;
+        if (!Array.isArray(result)) {
 
-        if(!app) throw new Error(t("not_found"));
+            throw new Error("Invalid applications data");
 
-        const versions = Array.isArray(app.versions)
-            ? app.versions : [];
+        }
 
-        const title = app.title || app.name || "Untitled";
+        applications = result.map(normalizeApplication);
 
-        const icon = safeUrl(app.icon_url || app.icon);
+        appCount.textContent =
+            String(applications.length).padStart(2, "0");
 
-        const downloadUrl = safeUrl(
-            app.download_url ||
-            versions[0]?.download_url ||
-            versions[0]?.file_url
-        );
+        renderApps();
 
-        const versionItems = versions.length
+    } catch (error) {
 
-            ? versions.map(v => {
+        console.error("Loading applications failed:", error);
 
-                const url = safeUrl(
-                    v.download_url || v.file_url || v.url
-                );
+        appGrid.innerHTML = "";
 
-                return `
+        emptyState.classList.add("show");
 
-                    <div class="version-item">
+        emptyState.querySelector("h3").textContent =
+            translate("error");
 
-                        <div>
-                            <strong>
-                                ${escapeHTML(v.version_name || v.version || v.version_code || "—")}
-                            </strong>
+        emptyState.querySelector("p").textContent =
+            error.message;
 
-                            <small>
-                                ${escapeHTML(formatSize(v.file_size || v.size))}
-                            </small>
-                        </div>
+    } finally {
 
-                        ${url ? `
-                            <a class="download-btn"
-                               href="${escapeHTML(url)}"
-                               target="_blank"
-                               rel="noopener noreferrer">
-                                ${t("download")}
-                            </a>
-                        ` : ""}
+        isLoading = false;
 
-                    </div>
+    }
 
-                `;
+}
 
-            }).join("")
 
-            : `<p>${t("no_versions")}</p>`;
+/* =====================================
+   12. HTML ESCAPE
+===================================== */
 
-        $("modalContent").innerHTML = `
+function escapeHTML(value) {
 
-            <div class="modal-heading">
+    return String(value ?? "").replace(/[&<>"']/g, char => {
 
-                <div class="app-icon">
+        const entities = {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        };
 
-                    ${icon
-                        ? `<img src="${escapeHTML(icon)}" alt="">`
-                        : escapeHTML(title.charAt(0))
-                    }
+        return entities[char];
 
+    });
+
+}
+
+
+/* =====================================
+   13. RENDER APPLICATIONS
+===================================== */
+
+function renderApps() {
+
+    if (!appGrid) return;
+
+    const searchTerm =
+        searchInput.value.trim().toLowerCase();
+
+    let filteredApps = applications.filter(app => {
+
+        const matchesSearch = [
+
+            app.name,
+            app.description,
+            app.category
+
+        ].join(" ").toLowerCase().includes(searchTerm);
+
+        const matchesCategory =
+            currentCategory === "all" ||
+            app.category === currentCategory;
+
+        return matchesSearch && matchesCategory;
+
+    });
+
+
+    appGrid.innerHTML = "";
+
+    resultCount.textContent =
+        filteredApps.length + " " + translate("app_count");
+
+
+    if (filteredApps.length === 0) {
+
+        emptyState.classList.add("show");
+
+        emptyState.querySelector("h3").textContent =
+            translate("empty_title");
+
+        emptyState.querySelector("p").textContent =
+            applications.length === 0
+                ? translate("no_apps")
+                : translate("empty_description");
+
+        return;
+
+    }
+
+    emptyState.classList.remove("show");
+
+
+    filteredApps.forEach(app => {
+
+        const card = document.createElement("article");
+
+        card.className = "app-card";
+
+        const iconHTML = app.icon
+            ? `
+                <img
+                    src="${escapeHTML(app.icon)}"
+                    alt="${escapeHTML(app.name)}"
+                    class="app-icon"
+                    style="object-fit:cover"
+                    onerror="this.style.display='none'"
+                >
+              `
+            : `
+                <div
+                    class="app-icon"
+                    style="background:${escapeHTML(app.color)}"
+                >
+                    ${escapeHTML(app.name.charAt(0).toUpperCase())}
                 </div>
+              `;
 
-                <div>
 
-                    <h2 id="modalTitle">
-                        ${escapeHTML(title)}
-                    </h2>
+        card.innerHTML = `
 
-                    <p>
-                        ${escapeHTML(categoryNameFor(app) || app.category_name || "None Store")}
-                    </p>
+            <div class="app-top">
+
+                ${iconHTML}
+
+                <div class="app-info">
+
+                    <h3>${escapeHTML(app.name)}</h3>
+
+                    <span>
+                        ${escapeHTML(app.category)}
+                    </span>
 
                 </div>
 
             </div>
 
-
-            <p class="modal-description">
-                ${escapeHTML(app.description || app.short_description || t("no_description"))}
+            <p class="app-description">
+                ${escapeHTML(app.description)}
             </p>
 
+            <div class="app-footer">
 
-            <div class="modal-meta">
+                <div class="app-meta">
 
-                <div>
-                    <span>${t("version")}</span>
-                    ${escapeHTML(app.version || versions[0]?.version_name || "—")}
+                    <span>
+                        ${escapeHTML(app.version)}
+                    </span>
+
+                    <span>
+                        ${escapeHTML(app.size)}
+                    </span>
+
                 </div>
-
-                <div>
-                    <span>${t("category")}</span>
-                    ${escapeHTML(categoryNameFor(app) || app.category_name || "—")}
-                </div>
-
-                <div>
-                    <span>${t("size")}</span>
-                    ${escapeHTML(formatSize(app.file_size || versions[0]?.file_size))}
-                </div>
-
-                <div>
-                    <span>${t("android")}</span>
-                    ${escapeHTML(app.min_android || "—")}
-                </div>
-
-            </div>
-
-
-            <div class="version-list">
-
-                <h3>${t("versions")}</h3>
-
-                ${versionItems}
-
-            </div>
-
-
-            ${downloadUrl ? `
 
                 <a
                     class="download-btn"
-                    style="display:block;text-align:center;margin-top:20px"
-                    href="${escapeHTML(downloadUrl)}"
+                    href="${escapeHTML(app.download)}"
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-                    ${t("download")}
+                    ${translate("download")}
                 </a>
 
-            ` : ""}
+            </div>
 
         `;
 
-    }
+        appGrid.appendChild(card);
 
-    catch(error) {
-
-        $("modalContent").innerHTML = `
-            <p>${escapeHTML(error.message || t("not_found"))}</p>
-        `;
-
-    }
+    });
 
 }
 
 
-/* =========================
-   TOAST
-========================= */
+/* =====================================
+   14. SEARCH
+===================================== */
 
-let toastTimer;
+searchInput.addEventListener("input", () => {
 
-function showToast(message) {
+    renderApps();
 
-    const toast = $("toast");
+});
 
-    toast.textContent = message;
 
-    toast.classList.add("show");
+/* =====================================
+   15. CATEGORY FILTER
+===================================== */
 
-    clearTimeout(toastTimer);
+document.querySelectorAll(".category-card").forEach(button => {
 
-    toastTimer = setTimeout(() => {
+    button.addEventListener("click", () => {
 
-        toast.classList.remove("show");
+        document.querySelectorAll(".category-card").forEach(item => {
 
-    },2500);
+            item.classList.remove("active");
+
+        });
+
+        button.classList.add("active");
+
+        currentCategory = button.dataset.category;
+
+        renderApps();
+
+    });
+
+});
+
+
+/* =====================================
+   16. INITIALIZATION
+===================================== */
+
+function initializeApp() {
+
+    applyTheme();
+
+    updateTranslations();
+
+    loadApplications();
 
 }
 
 
-/* =========================
-   EVENTS
-========================= */
-
-$("themeBtn").addEventListener("click",() => {
-
-    applyTheme(
-        state.theme === "light" ? "dark" : "light"
-    );
-
-});
-
-
-$("languageBtn").addEventListener("click",() => {
-
-    const menu = $("languageMenu");
-
-    menu.classList.toggle("show");
-
-});
-
-
-$("languageMenu").addEventListener("click",event => {
-
-    const button = event.target.closest("[data-lang]");
-
-    if(!button) return;
-
-    applyLanguage(button.dataset.lang);
-
-});
-
-
-$("menuBtn").addEventListener("click",() => {
-
-    $("menuBtn").classList.toggle("active");
-
-    $("mobileMenu").classList.toggle("show");
-
-});
-
-
-$("mobileMenu").addEventListener("click",event => {
-
-    if(event.target.closest("a")) {
-
-        $("menuBtn").classList.remove("active");
-
-        $("mobileMenu").classList.remove("show");
-
-    }
-
-});
-
-
-$("searchInput").addEventListener("input",event => {
-
-    state.query = event.target.value.trim();
-
-    $("clearSearch").classList.toggle(
-        "show",
-        state.query.length > 0
-    );
-
-    renderApps();
-
-});
-
-
-$("clearSearch").addEventListener("click",() => {
-
-    $("searchInput").value = "";
-
-    state.query = "";
-
-    $("clearSearch").classList.remove("show");
-
-    renderApps();
-
-});
-
-
-$("categoryGrid").addEventListener("click",event => {
-
-    const button = event.target.closest("[data-category]");
-
-    if(!button) return;
-
-    state.category = button.dataset.category;
-
-    renderCategories();
-
-    renderApps();
-
-});
-
-
-$("sortSelect").addEventListener("change",event => {
-
-    state.sort = event.target.value;
-
-    renderApps();
-
-});
-
-
-$("refreshBtn").addEventListener("click",loadData);
-
-$("retryBtn").addEventListener("click",loadData);
-
-
-$("appGrid").addEventListener("click",event => {
-
-    const button = event.target.closest("[data-details]");
-
-    if(!button) return;
-
-    showDetails(button.dataset.details);
-
-});
-
-
-$("modalClose").addEventListener("click",() => {
-
-    $("appModal").classList.remove("show");
-
-    document.body.style.overflow = "";
-
-});
-
-
-$("appModal").addEventListener("click",event => {
-
-    if(event.target === $("appModal")) {
-
-        $("appModal").classList.remove("show");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-
-document.addEventListener("keydown",event => {
-
-    if(event.key === "Escape") {
-
-        $("appModal").classList.remove("show");
-
-        $("languageMenu").classList.remove("show");
-
-        $("mobileMenu").classList.remove("show");
-
-        $("menuBtn").classList.remove("active");
-
-        document.body.style.overflow = "";
-
-    }
-
-});
-
-
-document.addEventListener("click",event => {
-
-    if(!event.target.closest(".language-box")) {
-
-        $("languageMenu").classList.remove("show");
-
-    }
-
-});
-
-
-/* =========================
-   INITIALIZE
-========================= */
-
-document.addEventListener("DOMContentLoaded",() => {
-
-    $("year")?.textContent = new Date().getFullYear();
-
-    applyTheme(state.theme);
-
-    applyLanguage(state.lang);
-
-    loadData();
-
-});
+initializeApp();
