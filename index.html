@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080d19">
+
+    <meta name="description"
+          content="None Store - مرجع معرفی اپلیکیشن‌ها، ابزارهای دیجیتال و خدمات آنلاین">
+
+    <meta name="author" content="None Store">
+
+    <meta name="robots" content="index, follow">
+
+    <title>None Store | Main Menu</title>
+
+    <link rel="stylesheet" href="main.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="header-inner">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">N</span>
+            <span>None Store</span>
+        </a>
+
+        <nav class="desktop-nav">
+
+            <button data-page="home" data-i18n="nav_home">
+                خانه
+            </button>
+
+            <button data-page="apps" data-i18n="nav_apps">
+                اپلیکیشن‌ها
+            </button>
+
+            <button data-page="categories" data-i18n="nav_categories">
+                دسته‌بندی‌ها
+            </button>
+
+            <button data-page="about" data-i18n="nav_about">
+                درباره ما
+            </button>
+
+        </nav>
+
+        <div class="header-actions">
+
+            <button id="themeBtn" class="icon-btn">
+                ☀
+            </button>
+
+            <button id="langBtn" class="lang-btn">
+                FA
+            </button>
+
+            <button id="menuBtn" class="icon-btn mobile-only">
+                ☰
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- MOBILE MENU -->
+
+<div id="mobileMenu" class="mobile-menu">
+
+    <button data-page="home" data-i18n="nav_home">
+        خانه
+    </button>
+
+    <button data-page="apps" data-i18n="nav_apps">
+        اپلیکیشن‌ها
+    </button>
+
+    <button data-page="categories" data-i18n="nav_categories">
+        دسته‌بندی‌ها
+    </button>
+
+    <button data-page="about" data-i18n="nav_about">
+        درباره ما
+    </button>
+
+</div>
+
+
+<!-- MAIN -->
+
+<main>
+
+
+<!-- HOME -->
+
+<section id="home" class="page-section active">
+
+    <div class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-badge" data-i18n="hero_badge">
+                دنیای دیجیتال در یک مکان
+            </span>
+
+            <h1 data-i18n="hero_title">
+                دنیای دیجیتال را کشف کن
+            </h1>
+
+            <p data-i18n="hero_description">
+                مجموعه‌ای از اپلیکیشن‌ها، ابزارها و خدمات دیجیتال
+                در یک فضای ساده و کاربردی.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="primary-btn"
+                        data-page="apps"
+                        data-i18n="hero_button">
+                    مشاهده اپلیکیشن‌ها
+                </button>
+
+                <button class="secondary-btn"
+                        data-page="categories"
+                        data-i18n="hero_categories">
+                    دسته‌بندی‌ها
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="visual-card">
+
+                <div class="visual-icon">✦</div>
+
+                <h2>None Store</h2>
+
+                <p>Digital World</p>
+
+                <div class="visual-line"></div>
+
+                <div class="visual-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-section">
+
+        <h2 data-i18n="search_title">
+            دنبال چی می‌گردی؟
+        </h2>
+
+        <div class="search-box">
+
+            <span>⌕</span>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="جست‌وجوی اپلیکیشن..."
+                data-i18n-placeholder="search_placeholder">
+
+        </div>
+
+    </div>
+
+
+    <!-- CATEGORIES -->
+
+    <div class="section-container">
+
+        <div class="section-heading">
+
+            <h2 data-i18n="categories_title">
+                دسته‌بندی‌ها
+            </h2>
+
+            <button data-page="categories" class="text-btn"
+                    data-i18n="view_all">
+                مشاهده همه
+            </button>
+
+        </div>
+
+        <div id="homeCategories" class="category-grid"></div>
+
+    </div>
+
+
+    <!-- APPS -->
+
+    <div class="section-container">
+
+        <div class="section-heading">
+
+            <h2 data-i18n="popular_apps">
+                اپلیکیشن‌ها
+            </h2>
+
+            <button data-page="apps" class="text-btn"
+                    data-i18n="view_all">
+                مشاهده همه
+            </button>
+
+        </div>
+
+        <div id="homeApps" class="apps-grid"></div>
+
+    </div>
+
+</section>
+
+
+<!-- APPS PAGE -->
+
+<section id="apps" class="page-section">
+
+    <div class="page-heading">
+
+        <span class="hero-badge">NONE STORE</span>
+
+        <h1 data-i18n="apps_title">
+            اپلیکیشن‌ها
+        </h1>
+
+        <p data-i18n="apps_description">
+            اپلیکیشن‌های موردنیاز خود را پیدا کنید.
+        </p>
+
+    </div>
+
+    <div class="search-box page-search">
+
+        <span>⌕</span>
+
+        <input
+            type="search"
+            id="appsSearch"
+            placeholder="جست‌وجو...">
+
+    </div>
+
+    <div id="appsGrid" class="apps-grid"></div>
+
+    <div id="emptyApps" class="empty-state" hidden>
+        <span>⌕</span>
+        <p data-i18n="no_results">موردی پیدا نشد.</p>
+    </div>
+
+</section>
+
+
+<!-- CATEGORIES PAGE -->
+
+<section id="categories" class="page-section">
+
+    <div class="page-heading">
+
+        <h1 data-i18n="categories_title">
+            دسته‌بندی‌ها
+        </h1>
+
+        <p data-i18n="categories_description">
+            محتوا را بر اساس دسته‌بندی پیدا کنید.
+        </p>
+
+    </div>
+
+    <div id="categoriesGrid" class="category-grid"></div>
+
+</section>
+
+
+<!-- ABOUT PAGE -->
+
+<section id="about" class="page-section">
+
+    <div class="about-container">
+
+        <div class="about-logo">N</div>
+
+        <h1>None Store</h1>
+
+        <p data-i18n="about_description">
+            None Store یک پلتفرم برای معرفی اپلیکیشن‌ها،
+            ابزارهای دیجیتال، فایل‌ها و خدمات آنلاین است.
+        </p>
+
+        <div class="about-info">
+
+            <div>
+                <span>01</span>
+                <p data-i18n="about_feature1">
+                    دسترسی آسان
+                </p>
+            </div>
+
+            <div>
+                <span>02</span>
+                <p data-i18n="about_feature2">
+                    طراحی ساده
+                </p>
+            </div>
+
+            <div>
+                <span>03</span>
+                <p data-i18n="about_feature3">
+                    دنیای دیجیتال
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-logo">
+        <span class="logo-icon">N</span>
+        None Store
+    </div>
+
+    <p data-i18n="footer_text">
+        دنیای دیجیتال در یک مکان.
+    </p>
+
+    <span class="copyright">
+        © 2026 None Store
+    </span>
+
+</footer>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
