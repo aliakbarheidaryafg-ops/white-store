@@ -2785,3 +2785,73 @@ a {
     }
 
 }
+
+/* =========================
+   FIX HORIZONTAL OVERFLOW
+========================= */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img,
+video,
+svg,
+canvas {
+    max-width: 100%;
+}
+
+.container,
+section,
+header,
+footer,
+main {
+    max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+/* جلوگیری از بیرون‌زدگی کارت‌ها */
+.app-card,
+.category-card,
+.stat-card,
+.hero,
+.search-box {
+    min-width: 0;
+}
+
+/* جلوگیری از بیرون‌زدگی متن */
+h1,
+h2,
+h3,
+p,
+span {
+    overflow-wrap: anywhere;
+}
+
+/* موبایل */
+@media (max-width: 768px) {
+    body {
+        overflow-x: clip;
+    }
+
+    .container {
+        width: 100%;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
