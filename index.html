@@ -3,78 +3,72 @@
 
 <head>
 
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <meta name="theme-color" content="#f5f6f8">
+<meta name="theme-color" content="#f5f6fa">
 
-    <!-- SEO -->
-    <meta name="description"
-          content="White Store؛ مرجعی برای معرفی، کشف و دسترسی به اپلیکیشن‌ها، بازی‌ها و ابزارهای دیجیتال.">
+<meta name="description"
+content="White Store؛ مرجعی برای کشف، معرفی و دانلود اپلیکیشن‌ها و ابزارهای دیجیتال.">
 
-    <meta name="author" content="White Store">
+<meta name="author" content="White Store">
 
-    <meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow">
 
-    <!-- Google Verification -->
-    <meta name="google-site-verification"
-          content="M2qBFtaV9_PJRfk3AlIROYk3g8ZYYa6QEsd0w7TQRoE">
+<meta name="google-site-verification"
+content="M2qBFtaV9_PJRfk3AlIROYk3g8ZYYa6QEsd0w7TQRoE">
 
-    <!-- SITE NAME -->
+<link rel="canonical" href="https://white-store.pages.dev/">
+
 <meta property="og:site_name" content="White Store">
 
-<meta property="og:title"
-      content="White Store | Main Menu">
+<meta property="og:title" content="White Store | Main Menu">
 
 <meta property="og:description"
-      content="White Store؛ مرجعی برای کشف و دسترسی به اپلیکیشن‌ها و ابزارهای دیجیتال.">
+content="Discover applications and digital tools.">
 
 <meta property="og:url"
-      content="https://white-store.pages.dev/">
+content="https://white-store.pages.dev/">
 
 <meta property="og:type" content="website">
 
-
-<!-- GOOGLE SITE NAME -->
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "White Store",
-  "alternateName": "WhiteStore",
-  "url": "https://white-store.pages.dev/"
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"White Store",
+  "alternateName":"WhiteStore",
+  "url":"https://white-store.pages.dev/"
 }
 </script>
 
-    <!-- Website Title -->
-    <title>White Store | Main Menu</title>
+<title>White Store | Main Menu</title>
 
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="main.css">
-
-    <!-- Mobile Interaction Optimization -->
-    <style>
-        * {
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        a,
-        button,
-        input,
-        select {
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        button {
-            -webkit-touch-callout: none;
-        }
-    </style>
+<link rel="stylesheet" href="main.css">
 
 </head>
 
 <body>
+
+<!-- SPLASH -->
+
+<div class="splash-screen" id="splashScreen">
+
+    <div class="splash-content">
+
+        <div class="splash-logo">W</div>
+
+        <h2>White Store</h2>
+
+        <span class="splash-loader"></span>
+
+        <p>DIGITAL WORLD</p>
+
+    </div>
+
+</div>
+
 
 <!-- HEADER -->
 
@@ -92,6 +86,7 @@
 
         </a>
 
+
         <nav class="desktop-nav">
 
             <a href="#home" data-i18n="nav_home">خانه</a>
@@ -104,25 +99,34 @@
 
         </nav>
 
+
         <div class="header-actions">
 
-            <button class="icon-btn" id="themeBtn">
+            <button class="icon-btn"
+                    id="themeBtn"
+                    aria-label="Change theme">
 
                 <svg viewBox="0 0 24 24">
+
                     <circle cx="12" cy="12" r="4"/>
-                    <path d="M12 2v2m0 16v2
+
+                    <path d="
+                    M12 2v2m0 16v2
                     M4.93 4.93l1.42 1.42
                     m11.3 11.3 1.42 1.42
                     M2 12h2m16 0h2
                     M4.93 19.07l1.42-1.42
                     m11.3-11.3 1.42-1.42"/>
+
                 </svg>
 
             </button>
 
+
             <div class="language-box">
 
-                <button class="language-btn" id="languageBtn">
+                <button class="language-btn"
+                        id="languageBtn">
 
                     <span>🌐</span>
 
@@ -131,6 +135,7 @@
                     <span>⌄</span>
 
                 </button>
+
 
                 <div class="language-menu" id="languageMenu">
 
@@ -146,7 +151,9 @@
 
             </div>
 
-            <button class="menu-btn" id="menuBtn">
+
+            <button class="menu-btn" id="menuBtn"
+                    aria-label="Menu">
 
                 <span></span>
                 <span></span>
@@ -176,13 +183,16 @@
 </div>
 
 
+<!-- MAIN -->
+
 <main>
+
 
 <!-- HERO -->
 
 <section class="hero container" id="home">
 
-    <div class="hero-content">
+    <div class="hero-content reveal">
 
         <div class="hero-badge">
 
@@ -193,6 +203,7 @@
             </span>
 
         </div>
+
 
         <h1>
 
@@ -207,29 +218,37 @@
 
         </h1>
 
+
         <p data-i18n="hero_description">
-            White Store فضایی برای کشف، معرفی و دسترسی
-            به مجموعه‌ای از اپلیکیشن‌ها، بازی‌ها و ابزارهای دیجیتال است.
+
+            مجموعه‌ای از اپلیکیشن‌ها، ابزارها و
+            تجربه‌های دیجیتال؛ همه در یک مکان.
+
         </p>
 
-        <div class="hero-search">
 
-            <svg viewBox="0 0 24 24">
-                <circle cx="11" cy="11" r="7"/>
-                <path d="m16 16 4 4"/>
-            </svg>
+        <div class="hero-buttons">
 
-            <input
-                type="search"
-                id="searchInput"
-                placeholder="جستجوی اپلیکیشن..."
-                data-i18n-placeholder="search_placeholder"
-            >
+            <a href="#apps"
+               class="primary-btn"
+               data-i18n="explore_apps">
 
-            <button id="clearSearch"
-                    class="clear-search">×</button>
+                مشاهده اپلیکیشن‌ها
+
+                <span>↙</span>
+
+            </a>
+
+            <a href="#about"
+               class="secondary-btn"
+               data-i18n="learn_more">
+
+                بیشتر بدانید
+
+            </a>
 
         </div>
+
 
         <div class="hero-meta">
 
@@ -237,7 +256,7 @@
                 ساده، سریع و همیشه در دسترس
             </span>
 
-            <span id="apiStatus" class="api-status">
+            <span class="api-status" id="apiStatus">
 
                 <i></i>
 
@@ -252,16 +271,25 @@
     </div>
 
 
-    <div class="hero-visual">
+    <!-- VISUAL -->
+
+    <div class="hero-visual reveal">
+
+        <div class="visual-orbit"></div>
+
+        <div class="visual-orbit orbit-two"></div>
+
 
         <div class="visual-card">
 
             <div class="visual-logo">W</div>
 
             <div class="visual-lines">
+
                 <span></span>
                 <span></span>
                 <span></span>
+
             </div>
 
             <div class="visual-bottom">
@@ -274,29 +302,35 @@
 
         </div>
 
+
         <div class="floating-card floating-one">
 
             <span>✦</span>
 
             <div>
+
                 <strong>Discover</strong>
-                <small>New apps</small>
+
+                <small>New applications</small>
+
             </div>
 
         </div>
+
 
         <div class="floating-card floating-two">
 
             <span>↗</span>
 
             <div>
+
                 <strong>Explore</strong>
+
                 <small>Digital world</small>
+
             </div>
 
         </div>
-
-        <div class="visual-orbit"></div>
 
     </div>
 
@@ -305,7 +339,7 @@
 
 <!-- STATS -->
 
-<section class="stats container">
+<section class="stats container reveal">
 
     <div class="stat-item">
 
@@ -315,6 +349,7 @@
 
     </div>
 
+
     <div class="stat-item">
 
         <strong>04</strong>
@@ -322,6 +357,7 @@
         <span data-i18n="stat_languages">زبان</span>
 
     </div>
+
 
     <div class="stat-item">
 
@@ -338,7 +374,7 @@
 
 <section class="section container" id="categories">
 
-    <div class="section-heading">
+    <div class="section-heading reveal">
 
         <div>
 
@@ -348,11 +384,16 @@
                 دسته‌بندی‌ها
             </h2>
 
+            <p data-i18n="categories_description">
+                اپلیکیشن‌ها را بر اساس نیازت پیدا کن.
+            </p>
+
         </div>
 
     </div>
 
-    <div class="category-grid" id="categoryGrid">
+
+    <div class="category-grid reveal">
 
         <button class="category-card active"
                 data-category="all">
@@ -363,6 +404,7 @@
 
         </button>
 
+
         <button class="category-card"
                 data-category="tools">
 
@@ -371,6 +413,7 @@
             <span data-i18n="cat_tools">ابزارها</span>
 
         </button>
+
 
         <button class="category-card"
                 data-category="games">
@@ -381,6 +424,7 @@
 
         </button>
 
+
         <button class="category-card"
                 data-category="social">
 
@@ -389,6 +433,7 @@
             <span data-i18n="cat_social">اجتماعی</span>
 
         </button>
+
 
         <button class="category-card"
                 data-category="productivity">
@@ -404,11 +449,11 @@
 </section>
 
 
-<!-- APPS -->
+<!-- APPLICATIONS -->
 
 <section class="section container" id="apps">
 
-    <div class="section-heading">
+    <div class="section-heading reveal">
 
         <div>
 
@@ -418,39 +463,76 @@
                 اپلیکیشن‌ها
             </h2>
 
+            <p data-i18n="apps_description">
+                مجموعه‌ای از برنامه‌های کاربردی.
+            </p>
+
         </div>
 
+
         <span class="result-count" id="resultCount">
-            0 Apps
+            0
         </span>
 
     </div>
 
 
-    <div class="toolbar">
+    <!-- SEARCH -->
+
+    <div class="apps-search reveal">
+
+        <svg viewBox="0 0 24 24">
+
+            <circle cx="11" cy="11" r="7"/>
+
+            <path d="m16 16 4 4"/>
+
+        </svg>
+
+
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="جستجوی اپلیکیشن..."
+            data-i18n-placeholder="search_placeholder"
+        >
+
+
+        <button id="clearSearch"
+                class="clear-search"
+                aria-label="Clear search">
+
+            ×
+
+        </button>
+
+    </div>
+
+
+    <!-- TOOLBAR -->
+
+    <div class="toolbar reveal">
 
         <select id="sortSelect">
 
-            <option value="newest"
-                    data-i18n="sort_newest">
+            <option value="newest" data-i18n="sort_newest">
                 جدیدترین
             </option>
 
-            <option value="name"
-                    data-i18n="sort_name">
+            <option value="name" data-i18n="sort_name">
                 نام
             </option>
 
-            <option value="featured"
-                    data-i18n="sort_featured">
+            <option value="featured" data-i18n="sort_featured">
                 ویژه‌ها
             </option>
 
         </select>
 
+
         <button id="refreshBtn" class="refresh-btn">
 
-            ↻
+            <span class="refresh-icon">↻</span>
 
             <span data-i18n="refresh">
                 به‌روزرسانی
@@ -461,19 +543,12 @@
     </div>
 
 
+    <!-- APP GRID -->
+
     <div class="app-grid" id="appGrid"></div>
 
 
-    <div class="loading-state" id="loadingState">
-
-        <span class="loader"></span>
-
-        <p data-i18n="loading">
-            در حال دریافت اپلیکیشن‌ها...
-        </p>
-
-    </div>
-
+    <!-- EMPTY -->
 
     <div class="empty-state" id="emptyState">
 
@@ -490,17 +565,37 @@
     </div>
 
 
+    <!-- ERROR -->
+
     <div class="error-state" id="errorState" hidden>
 
-        <p data-i18n="load_error">
-            دریافت اطلاعات ناموفق بود.
-        </p>
+        <span>⚠</span>
 
-        <button id="retryBtn"
-                class="retry-btn"
+        <h3 data-i18n="error_title">
+            ارتباط برقرار نشد
+        </h3>
+
+        <p id="errorMessage"></p>
+
+        <button id="retryBtn" class="retry-btn"
                 data-i18n="retry">
+
             تلاش دوباره
+
         </button>
+
+    </div>
+
+
+    <!-- LOADING -->
+
+    <div class="loading-state" id="loadingState">
+
+        <span class="loader"></span>
+
+        <p data-i18n="loading">
+            در حال دریافت اطلاعات...
+        </p>
 
     </div>
 
@@ -509,29 +604,40 @@
 
 <!-- ABOUT -->
 
-<section class="about-section container" id="about">
+<section class="about-section container reveal" id="about">
 
     <div class="about-content">
 
         <span class="eyebrow">ABOUT WHITE</span>
 
         <h2 data-i18n="about_title">
-            دنیایی فراتر از اپلیکیشن‌ها.
+            فراتر از یک فروشگاه اپلیکیشن.
         </h2>
 
         <p data-i18n="about_description">
-            White Store بستری برای معرفی، کشف و انتشار
-            اپلیکیشن‌ها، بازی‌ها و ابزارهای دیجیتال است.
 
-            هدف ما ایجاد فضایی ساده و قابل دسترس برای
-            آشنایی با نرم‌افزارهای کاربردی و تجربه‌های جدید دیجیتال است.
+            White Store فضایی برای معرفی،
+            کشف و انتشار اپلیکیشن‌ها و ابزارهای دیجیتال است.
+
         </p>
 
+        <a href="#apps"
+           class="about-link"
+           data-i18n="explore_apps">
+
+            مشاهده اپلیکیشن‌ها
+
+            <span>↙</span>
+
+        </a>
+
     </div>
+
 
     <div class="about-mark">W</div>
 
 </section>
+
 
 </main>
 
@@ -560,6 +666,7 @@
 
         </div>
 
+
         <div class="footer-bottom">
 
             <span>© 2026 White Store</span>
@@ -575,14 +682,18 @@
 </footer>
 
 
-<!-- APP DETAILS MODAL -->
+<!-- MODAL -->
 
 <div class="modal-backdrop" id="appModal">
 
     <div class="app-modal">
 
         <button class="modal-close"
-                id="modalClose">×</button>
+                id="modalClose">
+
+            ×
+
+        </button>
 
         <div id="modalContent"></div>
 
@@ -591,10 +702,10 @@
 </div>
 
 
+<!-- TOAST -->
+
 <div class="toast" id="toast"></div>
 
-
-<!-- JAVASCRIPT -->
 
 <script src="main.js"></script>
 
